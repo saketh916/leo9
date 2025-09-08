@@ -65,8 +65,8 @@ const Hero = () => {
           <div className={`inline-flex items-center px-4 py-2 mb-8 bg-white/10 backdrop-blur-md rounded-full border border-white/20 transition-all duration-1000 ${
             isLoaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
           }`}>
-            <Sparkles className="w-4 h-4 mr-2 text-yellow-400" />
-            <span className="text-sm text-white/80">Creative Digital Studio</span>
+            
+            
           </div>
 
           {/* Main Heading */}
